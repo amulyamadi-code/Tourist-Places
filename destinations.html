@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Destinations</title>
+<link rel="stylesheet" href="styles.css">
+<script>
+function showPackage(place, details) {
+    document.getElementById("placeName").innerText = place;
+    document.getElementById("packageDetails").innerText = details;
+    document.getElementById("popup").style.display = "block";
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+</head>
+
+<body>
+
+<header>
+<h1>Top Destinations in India</h1>
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="destinations.html">Destinations</a>
+<a href="stay.html">Stay</a>
+<a href="contact.html">Contact</a>
+<a href="spot.html">Spot</a>
+</nav>
+
+<div class="container">
+
+<div class="grid">
+<div class="card" onclick="showPackage('Agra','2 Days Taj Mahal Tour - Price ₹8000')">
+<img src="https://upload.wikimedia.org/wikipedia/commons/6/68/Taj_Mahal%2C_Agra%2C_India.jpg">
+<h3>Agra</h3>
+<p>Home of the Taj Mahal.</p>
+</div>
+
+<div class="card" onclick="showPackage('Goa','3 Days Beach Tour - Price ₹12000')">
+<img src="https://www.holidest.com/images/indiatours/goa/romantic-Goa-4.JPG">
+<h3>Goa</h3>
+<p>Famous for beaches.</p>
+</div>
+
+<div class="card" onclick="showPackage('Kerala','4 Days Backwater Tour - Price ₹20000')">
+<img src="https://hblimg.mmtcdn.com/content/hubble/img/kerala_landscape/mmt/activities/m_Kerala_Dec2022_8_l_402_715.jpg">
+<h3>Kerala</h3>
+<p>God's own country.</p>
+</div>
+
+<div class="card" onclick="showPackage('Jaipur','2 Days Royal Jaipur Tour - Price ₹10000')">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/0a/c4/72/f6/jal-mahal-jaipur-tour.jpg">
+<h3>Jaipur</h3>
+<p>The Pink City known for forts and palaces.</p>
+</div>
+
+<div class="card" onclick="showPackage('Ladakh','5 Days Adventure Trip - Price ₹25000')">
+<img src="https://media.blacktomato.com/2024/07/Ladakh3.jpg">
+<h3>Ladakh</h3>
+<p>Beautiful mountains and adventure tourism.</p>
+</div>
+
+<div class="card" onclick="showPackage('Varanasi','2 Days Spiritual Tour - Price ₹9000')">
+<img src="https://servdharm.com/cdn/shop/articles/Wallpaper_900x.jpg">
+<h3>Varanasi</h3>
+<p>One of the oldest spiritual cities in the world.</p>
+</div>
+
+<div class="card" onclick="showPackage('Mysore','2 Days Heritage Tour - Price ₹8500')">
+<img src="https://www.fabhotels.com/blog/wp-content/uploads/2019/05/Mysore-palace_600.jpg">
+<h3>Mysore</h3>
+<p>Famous for Mysore Palace and Dasara festival.</p>
+</div>
+
+<div class="card" onclick="showPackage('Ooty','3 Days Hill Station Trip - Price ₹11000')">
+<img src="https://s3.india.com/wp-content/uploads/2024/07/Historical-Places-To-Visit-In-Ooty.jpg">
+<h3>Ooty</h3>
+<p>A beautiful hill station in Tamil Nadu.</p>
+</div>
+
+<div class="card" onclick="showPackage('Manali','4 Days Snow Adventure - Price ₹15000')">
+<img src="https://s7ap1.scene7.com/is/image/incredibleindia/solang-nullah-manali-himachal-pradesh-1-attr-hero">
+<h3>Manali</h3>
+<p>Popular hill station in Himachal Pradesh.</p>
+</div>
+
+<div class="card" onclick="showPackage('Rishikesh','2 Days Yoga Retreat - Price ₹9500')">
+<img src="https://images.nativeplanet.com/img/2023/06/rishikesh34-1686056150.jpg">
+<h3>Rishikesh</h3>
+<p>Yoga capital of the world.</p>
+</div>
+
+<div class="card" onclick="showPackage('Hampi','2 Days Temple Exploration - Price ₹7000')">
+<img src="https://carams.in/wp-content/uploads/2018/11/Hampi.jpg">
+<h3>Hampi</h3>
+<p>Historic ruins and temples in Karnataka.</p>
+</div>
+
+<div class="card" onclick="showPackage('Darjeeling','3 Days Tea Garden Tour - Price ₹14000')">
+<img src=cccc>
+<h3>Darjeeling</h3>
+<p>Famous for tea gardens and mountain views.</p>
+</div>
+
+<div class="card" onclick="showPackage('Khajuraho','2 Days Temple Tour - Price ₹9000')">
+<img src="https://images.travelandleisureasia.com/wp-content/uploads/sites/3/2025/06/25125102/khajuraho-fi.jpeg">
+<h3>Khajuraho</h3>
+<p>Known for beautiful ancient temples.</p>
+</div>
+
+<div class="card" onclick="showPackage('Amritsar','2 Days Golden Temple Tour - Price ₹8500')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQWnKuR_LotILPLiqYDMIbHBm8vSv2AHUJgw&s">
+<h3>Amritsar</h3>
+<p>Home to the Golden Temple.</p>
+</div>
+
+<div class="card" onclick="showPackage('Amber Palace','1 Day Fort Tour - Price ₹7500')">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRb5wYA-VTXF2oJ5lWqP7MpKWHmMp8j9RKACg&s">
+<h3>Amber Palace</h3>
+<p>Magnificent fort in Jaipur known for its grand architecture.</p>
+</div>
+
+</div>
+</div>
+<!-- Popup Modal -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup()">&times;</span>
+    <h2 id="placeName"></h2>
+    <p id="packageDetails"></p>
+  </div>
+</div>
+
+</body>
+</html>
